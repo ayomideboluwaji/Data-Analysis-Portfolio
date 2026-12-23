@@ -17,7 +17,7 @@ The dashboard covers a few areas of business performance:
 
 ### Tools Used
 
-- Microsoft Excel 2016
+- Microsoft Excel
 
 ### What I Wanted to Achieve
 
