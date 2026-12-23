@@ -19,6 +19,6 @@ The dashboard covers a few areas of business performance:
 
 - Microsoft Excel
 
-### What I Wanted to Achieve
+### What I Want to Achieve
 
 The goal was to bring important business figures together in one place, making it easier to compare performance and identify areas that deserve attention.
