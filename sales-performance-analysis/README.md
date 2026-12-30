@@ -1,6 +1,6 @@
 # Sales Performance Analysis
 
-![Dashboard](IMG-20261229-WA0009.jpg)
+![Dashboard](REVISED%20DASHBOARD%20II.jpg)
 
 ## About
 
